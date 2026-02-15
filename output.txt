@@ -1,0 +1,2 @@
+Your computed average is = 79.40
+Your computed standard deviation is = 15.72
